@@ -1,0 +1,9 @@
+.name{
+     text-align: center;
+}
+
+.sum{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
